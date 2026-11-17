@@ -3,6 +3,8 @@
 Operating notes for the `use1` cluster that
 [v-deployments](https://github.com/Vanguard-Enterprise/v-deployments) deploys.
 
+- [[Status]]
+
 ## Platform
 - [[Talos and Cilium]]
 - [[Cilium Migration Runbook]]

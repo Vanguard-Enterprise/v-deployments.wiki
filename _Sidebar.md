@@ -1,3 +1,5 @@
+- [[Status]]
+
 
 ## Platform
 - [[Talos and Cilium]]
